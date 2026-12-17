@@ -1036,7 +1036,7 @@
 
     var html = '';
     state.filtered.forEach(function(e) {
-      html += '<button class="emoji-btn" data-emoji="' + escapeAttr(e.char) + '" title="' + getText('click-to-copy') + '">' +
+      html += '<button class="emoji-btn" data-emoji="' + escapeAttr(e.char) + '" title="' + escapeAttr(e.name) + '">' +
         e.char +
         '</button>';
     });
@@ -1060,11 +1060,20 @@
 
   function renderCategories() {
     if (!categoryTabsEl) return;
+
+    // Count emojis per category
+    var counts = {};
+    EMOJIS.forEach(function(e) {
+      counts[e.category] = (counts[e.category] || 0) + 1;
+    });
+    counts['all'] = EMOJIS.length;
+
     var html = '';
     CATEGORIES.forEach(function(cat) {
       var active = state.category === cat.key ? ' active' : '';
-      html += '<button class="cat-tab' + active + '" data-category="' + cat.key + '" data-i18n="' + cat.i18n + '">' +
-        getText(cat.i18n) +
+      var count = counts[cat.key] || 0;
+      html += '<button class="cat-tab' + active + '" data-category="' + cat.key + '">' +
+        getText(cat.i18n) + ' (' + count + ')' +
         '</button>';
     });
     categoryTabsEl.innerHTML = html;

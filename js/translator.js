@@ -11,7 +11,7 @@
       'site-desc': 'Free emoji copy paste tool. Browse 3,700+ emojis, click to copy instantly. Search emojis by name, category, or keyword. No signup, no ads.',
       'hero-title': 'Copy & Paste Any Emoji Instantly',
       'hero-subtitle': 'Click any emoji to copy it to your clipboard. Search, browse, and discover the perfect emoji.',
-      'search-placeholder': 'Search emojis...',
+      'search-placeholder': 'Search emojis... try "heart", "fire", "dog", "flag"',
       'category-smileys': 'Smileys',
       'category-hearts': 'Hearts',
       'category-animals': 'Animals',
