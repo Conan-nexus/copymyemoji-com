@@ -226,7 +226,7 @@ a:hover {
   margin-bottom: 1rem;
 }
 
-/* ===== EMOJI GRID ===== */
+/* ===== EMOJI GRID - SQUARE CELLS ===== */
 .emoji-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
