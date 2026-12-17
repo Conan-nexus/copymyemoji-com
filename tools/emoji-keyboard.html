@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emoji Keyboard — Click & Copy Emojis Online | Copy My Emoji</title>
+  <meta name="description" content="Free online emoji keyboard. Click any emoji to copy it instantly. Browse smileys, hearts, animals, food, and more. No download, no signup.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://copymyemoji.com/tools/emoji-keyboard">
+  <meta property="og:title" content="Emoji Keyboard — Click & Copy Emojis Online | Copy My Emoji">
+  <meta property="og:description" content="Free online emoji keyboard. Click any emoji to copy it instantly. Browse smileys, hearts, animals, food, and more. No download, no signup.">
+  <meta property="og:url" content="https://copymyemoji.com/tools/emoji-keyboard">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://copymyemoji.com/img/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="/img/logo.png" alt="Copy My Emoji" class="logo-img" width="32" height="32">
+        <span>Copy My Emoji</span>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en" onclick="window.emojiLang && window.emojiLang.setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="window.emojiLang && window.emojiLang.setLang('fr')">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="main-content">
+    <div class="tool-heading">
+      <h1 data-i18n="tool-emoji-keyboard-title">Emoji Keyboard</h1>
+      <p data-i18n="tool-emoji-keyboard-desc">Click any emoji to copy it to your clipboard. Browse smileys, hearts, animals, food, and more.</p>
+    </div>
+
+    <div class="tool-card">
+      <div id="emojiKeyboard"></div>
+    </div>
+  </main>
+
+  <!-- Toast -->
+  <div id="copyToast" class="copy-toast" data-i18n="copied">Copied!</div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong data-i18n="tools-heading">Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com" data-i18n="tool-pseudo">Pseudo Generator</a> •
+        <a href="https://maze-creator.com" data-i18n="tool-maze">Maze Generator</a> •
+        <a href="https://deadline-calculator.com" data-i18n="tool-deadline">Deadline Calculator</a> •
+        <a href="https://tap-tempo.net" data-i18n="tool-taptempo">Tap Tempo</a> •
+        <a href="https://actual-ruler.com" data-i18n="tool-actual-ruler">Actual Ruler</a> •
+        <a href="https://font-picker.com" data-i18n="tool-font-picker">Font Picker</a> •
+        <a href="https://check-my-password.com" data-i18n="tool-password">Password Check</a> •
+        <a href="https://color-palette.net" data-i18n="tool-color-palette">Color Palette</a> •
+        <a href="https://cover-letter-generator.com" data-i18n="tool-cover-letter">Cover Letter Generator</a>
+      </div>
+      <div class="legal-links">
+        <a href="/legal/privacy" data-i18n="privacy">Privacy Policy</a>
+        <a href="/legal/mentions-legales" data-i18n="legal-notice">Legal Notice</a>
+        <a href="/legal/terms" data-i18n="terms">Terms &amp; Conditions</a>
+        <a href="/blog/" data-i18n="blog-link">Blog</a>
+      </div>
+      <div class="footer-copy" data-i18n="copyright">&copy; 2026 Copy My Emoji</div>
+    </div>
+  </footer>
+
+  <script src="/js/translator.js"></script>
+  <script>
+(function() {
+  'use strict';
+
+  var EMOJI_CATEGORIES = [
+    {
+      key: 'kb-smileys',
+      emojis: ['😀','😃','😄','😁','😆','😅','🤣','😂','🙂','🙃','🫠','😉','😊','😇','🥰','😍','🤩','😘','😗','😚','😋','😛','😜','🤪','😝','🤑','🤗','🤭','🫢','🫣','🤫','🤔','🫡','🤐','🤨','😐','😑','😶','🫥','😏','😒','🙄','😬','😮‍💨','🤥','😌','😔','😪','🤤','😴','😷','🤒','🤕','🤢','🤮','🤧','🥵','🥶','🥴','😵','🤯','🤠','🥳','🥸','😎','🤓','🧐','😕','🫤','😟','🙁','😮','😯','😲','😳','🥺','😦','😧','😨','😰','😥','😢','😭','😱','😖','😣','😞','😓','😩','😫','🥱','😤','😡','😠','🤬']
+    },
+    {
+      key: 'kb-hearts',
+      emojis: ['❤️','🧡','💛','💚','💙','💜','🖤','🤍','🤎','💕','💞','💓','💗','💖','💘','💝','❤️‍🔥','🩵','🩶','🩷','💟','❣️','💔','❤️‍🩹']
+    },
+    {
+      key: 'kb-animals',
+      emojis: ['🐵','🐶','🐺','🐱','🦁','🐯','🦊','🐻','🐼','🐨','🐸','🐒','🐔','🐧','🐦','🐤','🐣','🐥','🦆','🦅','🦉','🦇','🐗','🐴','🦄','🐝','🐛','🦋','🐌','🐞','🐜','🦟','🦗','🦂','🐢','🐍','🦎','🦖','🦕','🐙','🦑','🦐','🦞','🦀','🐡','🐠','🐟','🐬','🐳','🦈','🐊','🐅','🐆','🦓','🦍','🦧','🐘','🦛','🦏','🐪','🐫','🦒','🦘','🦬','🐃','🐂','🐄','🐎','🐖','🐏','🐑','🦙','🐐','🦌','🐕','🐩','🦮','🐕‍🦺','🐈','🐓','🦃','🦚','🦜','🦢','🦩','🐇','🦝','🦨','🦡','🦫','🦦','🦥','🐁','🐀','🐿️','🦔','🐾']
+    },
+    {
+      key: 'kb-food',
+      emojis: ['🍏','🍎','🍐','🍊','🍋','🍌','🍉','🍇','🍓','🫐','🍈','🍒','🍑','🥭','🍍','🥥','🥝','🍅','🍆','🥑','🥦','🥬','🥒','🌶️','🫑','🌽','🥕','🧄','🧅','🥔','🍠','🫘','🥐','🍞','🥖','🥨','🧀','🥚','🍳','🧈','🥞','🧇','🥓','🥩','🍗','🍖','🦴','🌭','🍔','🍟','🍕','🫓','🥪','🥙','🧆','🌮','🌯','🫔','🥗','🥘','🫕','🥫','🍝','🍜','🍲','🍛','🍣','🍱','🥟','🦪','🍤','🍙','🍚','🍘','🍥','🥠','🥮','🍢','🍡','🍧','🍨','🍦','🥧','🧁','🍰','🎂','🍮','🍭','🍬','🍫','🍿','🍩','🍪','🌰','🥜','🍯','🥛','☕','🫖','🍵','🧃','🥤','🧋','🍶','🍺','🍻','🥂','🍷','🫗','🥃','🍸','🍹','🧉','🍾','🧊','🥄','🍴']
+    },
+    {
+      key: 'kb-activities',
+      emojis: ['⚽','🏀','🏈','⚾','🥎','🎾','🏐','🏉','🥏','🎱','🪀','🏓','🏸','🏒','🏑','🥍','🏏','🪃','🥅','⛳','🪁','🏹','🎣','🤿','🥊','🥋','🎽','🛹','🛼','🛷','⛸️','🥌','🎿','⛷️','🏂','🪂','🏋️','🤼','🤸','🤺','⛹️','🤾','🏌️','🏇','🧘','🏄','🏊','🤽','🚣','🧗','🚵','🚴','🎪','🎭','🎨','🎬','🎤','🎧','🎼','🎹','🥁','🪘','🎷','🎺','🪗','🎸','🪕','🎻','🎲','♟️','🎯','🎳','🎮','🕹️','🎰','🪩']
+    },
+    {
+      key: 'kb-travel',
+      emojis: ['🌍','🌎','🌏','🌐','🪐','🌙','☀️','⭐','🌟','🌠','🌌','☁️','⛅','🌤️','🌥️','🌦️','🌧️','⛈️','🌩️','🌪️','🌫️','🌊','💧','💦','☔','⛄','❄️','🏔️','⛰️','🌋','🗻','🏕️','🏖️','🏜️','🏝️','🏞️','🕌','🕍','⛩️','⛲','🌅','🌄','🌇','🌆','🏙️','🌃','🌉','🎠','🎡','🎢','🚂','🚃','🚄','🚅','🚆','🚇','🚈','🚉','🚊','🚝','🚞','🚋','🚌','🚍','🚎','🚐','🚑','🚒','🚓','🚔','🚕','🚖','🚗','🚘','🚙','🚚','🚛','🚜','🛴','🛵','🛺','🚲','🛞','✈️','🛫','🛬','🪂','💺','🚁','🚟','🚠','🚡','🛰️','🚀','🛸']
+    },
+    {
+      key: 'kb-objects',
+      emojis: ['⌚','📱','💻','⌨️','🖥️','🖨️','🖱️','🖲️','🕹️','💽','💾','💿','📀','📼','📷','📸','📹','🎥','📽️','🎞️','📞','☎️','📟','📠','📺','📻','🎙️','🎚️','🎛️','🧭','⏱️','⏲️','⏰','🕰️','⌛','📡','🔋','🔌','💡','🔦','🕯️','🪔','🧯','🗑️','🛢️','💸','💵','💴','💶','💷','💰','💳','💎','⚖️','🪜','🧰','🪛','🔧','🔨','⚒️','🛠️','⛏️','🪚','🔩','⚙️','🧲','🔫','💣','🧨','🪓','🔪','🗡️','⚔️','🛡️','🚬','⚰️','🪦','⚱️','🏺','🔮','📿','🧿','🪬','💈','⚗️','🔭','🔬','🕳️','💊','💉','🩸','🩹','🩺','🩻','🌡️','🧬','🦠','🧫','🧪','🌲','🌳','🌴','🌵','🌾','🌿','☘️','🍀','🍁','🍂','🍃','🍄','🪨','🪵']
+    },
+    {
+      key: 'kb-symbols',
+      emojis: ['☮️','✝️','☪️','🕉️','☸️','✡️','🔯','🕎','☯️','☦️','🛐','⛎','♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓','🆔','⚕️','♿','🚹','🚺','🚻','🚼','🚾','🛂','🛃','🛄','🛅','⚠️','🚸','⛔','🚫','🚳','🚭','🚯','🚱','🚷','📵','🔞','☢️','☣️','⬆️','↗️','➡️','↘️','⬇️','↙️','⬅️','↖️','↕️','↔️','↩️','↪️','⤴️','⤵️','🔃','🔄','🔙','🔚','🔛','🔜','🔝','🔀','🔁','🔂','▶️','⏩','⏭️','⏯️','◀️','⏪','⏮️','🔼','⏫','🔽','⏬','⏸️','⏹️','⏺️','⏏️','🎦','🔅','🔆','📶','📳','📴','♾️']
+    },
+    {
+      key: 'kb-flags',
+      emojis: ['🏳️','🏴','🏴‍☠️','🏁','🚩','🎌','🏳️‍🌈','🏳️‍⚧️','🇺🇳','🇫🇷','🇬🇧','🇺🇸','🇩🇪','🇮🇹','🇪🇸','🇵🇹','🇳🇱','🇧🇪','🇨🇭','🇦🇹','🇸🇪','🇳🇴','🇩🇰','🇫🇮','🇮🇪','🇬🇷','🇵🇱','🇨🇿','🇭🇺','🇷🇴','🇧🇬','🇷🇸','🇭🇷','🇺🇦','🇷🇺','🇨🇳','🇯🇵','🇰🇷','🇮🇳','🇧🇷','🇦🇷','🇲🇽','🇨🇦','🇦🇺','🇳🇿','🇿🇦','🇪🇬','🇮🇱','🇸🇦','🇦🇪','🇹🇷','🇹🇭','🇮🇩','🇵🇭','🇻🇳','🇲🇾','🇸🇬','🇵🇰','🇧🇩','🇳🇬','🇰🇪','🇲🇦','🇩🇿','🇹🇳']
+    }
+  ];
+
+  var container = document.getElementById('emojiKeyboard');
+
+  function render() {
+    var html = '';
+    EMOJI_CATEGORIES.forEach(function(cat) {
+      html += '<div class="kb-category-label" data-i18n="' + cat.key + '">' + cat.key + '</div>';
+      html += '<div class="keyboard-layout">';
+      cat.emojis.forEach(function(emoji) {
+        html += '<button class="kb-btn" data-emoji="' + emoji.replace(/"/g, '&quot;') + '" title="Click to copy">' + emoji + '</button>';
+      });
+      html += '</div>';
+    });
+    container.innerHTML = html;
+    // Apply translations
+    if (window.emojiLang) {
+      document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        var key = el.getAttribute('data-i18n');
+        if (key.indexOf('kb-') === 0) {
+          el.textContent = window.emojiLang.t(key);
+        }
+      });
+    }
+  }
+
+  function copyToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).catch(function() { fallbackCopy(text); });
+    } else { fallbackCopy(text); }
+    showToast();
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+
+  function showToast() {
+    var toast = document.getElementById('copyToast');
+    toast.classList.add('visible');
+    setTimeout(function() { toast.classList.remove('visible'); }, 1200);
+  }
+
+  container.addEventListener('click', function(e) {
+    var btn = e.target.closest('.kb-btn');
+    if (btn) {
+      var emoji = btn.getAttribute('data-emoji');
+      copyToClipboard(emoji);
+      btn.classList.remove('copied-anim');
+      void btn.offsetWidth;
+      btn.classList.add('copied-anim');
+    }
+  });
+
+  document.addEventListener('langChanged', function() {
+    document.querySelectorAll('.kb-category-label[data-i18n]').forEach(function(el) {
+      var key = el.getAttribute('data-i18n');
+      if (window.emojiLang) el.textContent = window.emojiLang.t(key);
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

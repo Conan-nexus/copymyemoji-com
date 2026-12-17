@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emoji Search — Find Any Emoji by Name or Keyword | Copy My Emoji</title>
+  <meta name="description" content="Search through 3,700+ emojis by name, keyword, or category. Find the perfect emoji instantly with our advanced emoji search tool.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://copymyemoji.com/tools/emoji-search">
+  <meta property="og:title" content="Emoji Search — Find Any Emoji by Name or Keyword | Copy My Emoji">
+  <meta property="og:description" content="Search through 3,700+ emojis by name, keyword, or category. Find the perfect emoji instantly.">
+  <meta property="og:url" content="https://copymyemoji.com/tools/emoji-search">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://copymyemoji.com/img/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="/img/logo.png" alt="Copy My Emoji" class="logo-img" width="32" height="32">
+        <span>Copy My Emoji</span>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en" onclick="window.emojiLang && window.emojiLang.setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="window.emojiLang && window.emojiLang.setLang('fr')">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <div class="tool-heading">
+      <h1 data-i18n="tool-emoji-search-title">Emoji Search</h1>
+      <p data-i18n="tool-emoji-search-desc">Search through 3,700+ emojis by name, keyword, or category.</p>
+    </div>
+
+    <div class="card">
+      <div class="search-bar">
+        <input type="text" id="emojiSearch" class="search-input" data-i18n-placeholder="search-placeholder" placeholder="Search emojis..." autocomplete="off">
+      </div>
+
+      <div id="categoryTabs" class="category-tabs"></div>
+
+      <div class="emoji-stats">
+        <span id="emojiCount" data-i18n-html="emoji-count">Showing 0 emojis</span>
+      </div>
+
+      <div id="emojiGrid" class="emoji-grid"></div>
+    </div>
+  </main>
+
+  <!-- Toast -->
+  <div id="copyToast" class="copy-toast" data-i18n="copied">Copied!</div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong data-i18n="tools-heading">Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com" data-i18n="tool-pseudo">Pseudo Generator</a> •
+        <a href="https://maze-creator.com" data-i18n="tool-maze">Maze Generator</a> •
+        <a href="https://deadline-calculator.com" data-i18n="tool-deadline">Deadline Calculator</a> •
+        <a href="https://tap-tempo.net" data-i18n="tool-taptempo">Tap Tempo</a> •
+        <a href="https://actual-ruler.com" data-i18n="tool-actual-ruler">Actual Ruler</a> •
+        <a href="https://font-picker.com" data-i18n="tool-font-picker">Font Picker</a> •
+        <a href="https://check-my-password.com" data-i18n="tool-password">Password Check</a> •
+        <a href="https://color-palette.net" data-i18n="tool-color-palette">Color Palette</a> •
+        <a href="https://cover-letter-generator.com" data-i18n="tool-cover-letter">Cover Letter Generator</a>
+      </div>
+      <div class="footer-links">
+        <strong data-i18n="legal-heading">Legal Information</strong>
+        <a href="/legal/privacy" data-i18n="privacy">Privacy Policy</a>
+        <a href="/legal/mentions-legales" data-i18n="legal-notice">Legal Notice</a>
+        <a href="/legal/terms" data-i18n="terms">Terms &amp; Conditions</a>
+        <a href="/blog/" data-i18n="blog-link">Blog</a>
+      </div>
+      <div class="footer-copy" data-i18n="copyright">
+        &copy; 2026 Copy My Emoji
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/translator.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

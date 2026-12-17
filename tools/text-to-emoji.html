@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text to Emoji Converter — Replace Words with Emojis | Copy My Emoji</title>
+  <meta name="description" content="Free text to emoji converter. Type any text and get emoji suggestions for keywords. Perfect for social media, bios, messages, and creative writing.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://copymyemoji.com/tools/text-to-emoji">
+  <meta property="og:title" content="Text to Emoji Converter — Replace Words with Emojis | Copy My Emoji">
+  <meta property="og:description" content="Free text to emoji converter. Type any text and get emoji suggestions for keywords.">
+  <meta property="og:url" content="https://copymyemoji.com/tools/text-to-emoji">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://copymyemoji.com/img/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="/img/logo.png" alt="Copy My Emoji" class="logo-img" width="32" height="32">
+        <span>Copy My Emoji</span>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en" onclick="window.emojiLang && window.emojiLang.setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="window.emojiLang && window.emojiLang.setLang('fr')">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <div class="tool-heading">
+      <h1 data-i18n="tool-text-to-emoji-title">Text to Emoji Converter</h1>
+      <p data-i18n="tool-text-to-emoji-desc">Type any text and get emoji suggestions for keywords. Perfect for social media, bios, and messages.</p>
+    </div>
+
+    <div class="card">
+      <div class="tt-layout">
+        <div class="tt-input-section">
+          <h3 data-i18n="tt-type-here">Type your text here...</h3>
+          <textarea id="ttInput" class="tt-textarea" rows="6" data-i18n-placeholder="tt-type-here" placeholder="Type your text here..."></textarea>
+        </div>
+        <div class="tt-output-section">
+          <h3 data-i18n="tt-emoji-preview">Emoji Preview</h3>
+          <div id="ttPreview" class="tt-preview"></div>
+        </div>
+      </div>
+      <div class="tt-matches">
+        <h3 data-i18n="tt-matching-emojis">Matching Emojis</h3>
+        <div id="ttResults" class="tt-results"></div>
+      </div>
+    </div>
+
+    <div class="card tt-about">
+      <h2>About Text to Emoji Converter</h2>
+      <p>Our text to emoji converter automatically detects keywords in your writing and suggests matching emojis. It works in real-time as you type. Simply enter your text in the box above, and the tool will highlight words that have emoji matches. Click any suggested emoji to copy it instantly.</p>
+      <p>This tool is perfect for:</p>
+      <ul>
+        <li><strong>Social media captions</strong> — Make your Instagram, TikTok, and Twitter posts more engaging with relevant emojis.</li>
+        <li><strong>Creative writing</strong> — Add visual flair to your stories, poems, and messages.</li>
+        <li><strong>Chat and messaging</strong> — Quickly find the right emoji for any conversation.</li>
+        <li><strong>Email subject lines</strong> — Stand out in crowded inboxes with emoji-enhanced subject lines.</li>
+      </ul>
+      <p>For a complete emoji browsing experience, visit our <a href="/">main emoji grid</a> with over 3,700 emojis organized by category. You can also try our <a href="/tools/emoji-keyboard">emoji keyboard</a> for quick access to frequently used emojis.</p>
+    </div>
+  </main>
+
+  <!-- Toast -->
+  <div id="copyToast" class="copy-toast" data-i18n="copied">Copied!</div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="cross-links">
+        <strong data-i18n="tools-heading">Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com" data-i18n="tool-pseudo">Pseudo Generator</a> •
+        <a href="https://maze-creator.com" data-i18n="tool-maze">Maze Generator</a> •
+        <a href="https://deadline-calculator.com" data-i18n="tool-deadline">Deadline Calculator</a> •
+        <a href="https://tap-tempo.net" data-i18n="tool-taptempo">Tap Tempo</a> •
+        <a href="https://actual-ruler.com" data-i18n="tool-actual-ruler">Actual Ruler</a> •
+        <a href="https://font-picker.com" data-i18n="tool-font-picker">Font Picker</a> •
+        <a href="https://check-my-password.com" data-i18n="tool-password">Password Check</a> •
+        <a href="https://color-palette.net" data-i18n="tool-color-palette">Color Palette</a> •
+        <a href="https://cover-letter-generator.com" data-i18n="tool-cover-letter">Cover Letter Generator</a>
+      </div>
+      <div class="footer-links">
+        <strong data-i18n="legal-heading">Legal Information</strong>
+        <a href="/legal/privacy" data-i18n="privacy">Privacy Policy</a>
+        <a href="/legal/mentions-legales" data-i18n="legal-notice">Legal Notice</a>
+        <a href="/legal/terms" data-i18n="terms">Terms &amp; Conditions</a>
+        <a href="/blog/" data-i18n="blog-link">Blog</a>
+      </div>
+      <div class="footer-copy" data-i18n="copyright">
+        &copy; 2026 Copy My Emoji
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/translator.js"></script>
+  <script>
+    (function() {
+      'use strict';
+
+      // Word-to-emoji mapping (100+ words)
+      var WORD_MAP = {
+        'happy': '😊', 'love': '❤️', 'sad': '😢', 'angry': '😠', 'cool': '😎',
+        'fire': '🔥', 'heart': '❤️', 'laugh': '😂', 'cry': '😭', 'wink': '😉',
+        'kiss': '😘', 'star': '⭐', 'moon': '🌙', 'sun': '☀️', 'rain': '🌧️',
+        'snow': '❄️', 'cloud': '☁️', 'storm': '⛈️', 'lightning': '⚡', 'ocean': '🌊',
+        'tree': '🌳', 'flower': '🌸', 'rose': '🌹', 'leaf': '🍃', 'pizza': '🍕',
+        'burger': '🍔', 'fries': '🍟', 'taco': '🌮', 'sushi': '🍣', 'cake': '🎂',
+        'coffee': '☕', 'beer': '🍺', 'wine': '🍷', 'cocktail': '🍸', 'water': '💧',
+        'dog': '🐶', 'cat': '🐱', 'bird': '🐦', 'fish': '🐟', 'horse': '🐴',
+        'rabbit': '🐇', 'bear': '🐻', 'lion': '🦁', 'tiger': '🐯', 'monkey': '🐵',
+        'frog': '🐸', 'panda': '🐼', 'fox': '🦊', 'wolf': '🐺', 'unicorn': '🦄',
+        'butterfly': '🦋', 'bee': '🐝', 'snail': '🐌', 'turtle': '🐢', 'snake': '🐍',
+        'dragon': '🐉', 'dinosaur': '🦖', 'whale': '🐳', 'dolphin': '🐬', 'shark': '🦈',
+        'car': '🚗', 'bus': '🚌', 'train': '🚂', 'plane': '✈️', 'rocket': '🚀',
+        'bicycle': '🚲', 'scooter': '🛴', 'boat': '⛵', 'house': '🏠', 'school': '🏫',
+        'hospital': '🏥', 'church': '⛪', 'castle': '🏰', 'tent': '⛺', 'camping': '🏕️',
+        'music': '🎵', 'guitar': '🎸', 'drum': '🥁', 'piano': '🎹', 'microphone': '🎤',
+        'party': '🎉', 'gift': '🎁', 'balloon': '🎈', 'confetti': '🎊', 'celebration': '🥳',
+        'run': '🏃', 'swim': '🏊', 'bike': '🚴', 'dance': '💃', 'medal': '🏅',
+        'trophy': '🏆', 'game': '🎮', 'dice': '🎲', 'chess': '♟️', 'target': '🎯',
+        'book': '📖', 'phone': '📱', 'computer': '💻', 'camera': '📷', 'tv': '📺',
+        'light': '💡', 'money': '💰', 'key': '🔑', 'lock': '🔒', 'bell': '🔔',
+        'clock': '⏰', 'calendar': '📅', 'pencil': '✏️', 'globe': '🌍', 'map': '🗺️',
+        'flag': '🏁', 'crown': '👑', 'ring': '💍', 'diamond': '💎', 'rainbow': '🌈',
+        'thumbs up': '👍', 'thumbs down': '👎', 'clap': '👏', 'wave': '👋', 'ok': '👌',
+        'pray': '🙏', 'muscle': '💪', 'brain': '🧠', 'eye': '👁️', 'ear': '👂',
+        'nose': '👃', 'mouth': '👄', 'hand': '✋', 'foot': '🦶', 'bone': '🦴',
+        'ghost': '👻', 'alien': '👽', 'robot': '🤖', 'skull': '💀', 'poop': '💩',
+        'clown': '🤡', 'mask': '😷', 'pill': '💊', 'needle': '💉', 'world': '🌏',
+        'night': '🌃', 'morning': '🌅', 'food': '🍽️', 'drink': '🥤', 'candy': '🍬',
+        'cookie': '🍪', 'donut': '🍩', 'ice cream': '🍦', 'chocolate': '🍫', 'popcorn': '🍿',
+        'salad': '🥗', 'pasta': '🍝', 'rice': '🍚', 'egg': '🥚', 'cheese': '🧀',
+        'baby': '👶', 'boy': '👦', 'girl': '👧', 'man': '👨', 'woman': '👩',
+        'family': '👨‍👩‍👧‍👦', 'friend': '🤝', 'angel': '👼', 'santa': '🎅', 'princess': '👸',
+        'superhero': '🦸', 'supervillain': '🦹', 'wizard': '🧙', 'fairy': '🧚', 'vampire': '🧛',
+        'mermaid': '🧜', 'elf': '🧝', 'genie': '🧞', 'zombie': '🧟', 'troll': '🧌'
+      };
+
+      var inputEl = document.getElementById('ttInput');
+      var previewEl = document.getElementById('ttPreview');
+      var resultsEl = document.getElementById('ttResults');
+
+      function processText() {
+        var text = inputEl.value;
+        if (!text.trim()) {
+          previewEl.textContent = '';
+          resultsEl.innerHTML = '';
+          return;
+        }
+
+        var words = text.toLowerCase().split(/\b/);
+        var matched = {};
+        var previewHtml = '';
+
+        words.forEach(function(word) {
+          var clean = word.replace(/[^a-z0-9\s]/g, '').trim();
+          if (clean && WORD_MAP[clean]) {
+            matched[clean] = WORD_MAP[clean];
+          }
+        });
+
+        // Build preview with emoji replacements
+        var preview = text;
+        var uniqueKeys = Object.keys(matched);
+        uniqueKeys.forEach(function(key) {
+          var re = new RegExp('\\b' + key + '\\b', 'gi');
+          preview = preview.replace(re, function(match) {
+            return matched[key];
+          });
+        });
+        previewEl.textContent = preview;
+
+        // Show matched emojis
+        if (uniqueKeys.length === 0) {
+          resultsEl.innerHTML = '<p class="tt-no-match">No matching emojis found. Keep typing...</p>';
+        } else {
+          var html = '';
+          uniqueKeys.forEach(function(key) {
+            html += '<button class="emoji-btn tt-result-btn" data-emoji="' + matched[key] + '">' +
+              matched[key] + ' <span class="tt-label">' + key + '</span></button>';
+          });
+          resultsEl.innerHTML = html;
+        }
+      }
+
+      // Clipboard copy for results
+      if (resultsEl) {
+        resultsEl.addEventListener('click', function(e) {
+          var btn = e.target.closest('.tt-result-btn');
+          if (!btn) return;
+          var emoji = btn.getAttribute('data-emoji');
+          if (!emoji) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(emoji).catch(function() {});
+          }
+          var toast = document.getElementById('copyToast');
+          if (toast) {
+            toast.textContent = 'Copied!';
+            toast.classList.add('visible');
+            setTimeout(function() { toast.classList.remove('visible'); }, 1200);
+          }
+        });
+      }
+
+      // Debounced input handler
+      var debounceTimer;
+      inputEl.addEventListener('input', function() {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(processText, 150);
+      });
+
+    })();
+  </script>
+</body>
+</html>

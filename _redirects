@@ -1,0 +1,8 @@
+# Ghost routes → 404
+/legal/contact.html /404.html 404
+/legal/contact /404.html 404
+/legal/privacy1 /404.html 404
+/legal/mentions-legales1 /404.html 404
+/es/* /404.html 404
+/de/* /404.html 404
+/ru/* /404.html 404
