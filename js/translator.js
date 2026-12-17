@@ -7,9 +7,9 @@
 
   const LANG = {
     en: {
-      'site-title': 'Emoji Copy Paste \u2014 Copy &amp; Paste 3,700+ Emojis Free Online | Copy My Emoji',
+      'site-title': 'Emoji Copy Paste \u2014 Copy & Paste 3,700+ Emojis Free Online | Copy My Emoji',
       'site-desc': 'Free emoji copy paste tool. Browse 3,700+ emojis, click to copy instantly. Search emojis by name, category, or keyword. No signup, no ads.',
-      'hero-title': 'Copy &amp; Paste Any Emoji Instantly',
+      'hero-title': 'Copy & Paste Any Emoji Instantly',
       'hero-subtitle': 'Click any emoji to copy it to your clipboard. Search, browse, and discover the perfect emoji.',
       'search-placeholder': 'Search emojis...',
       'category-smileys': 'Smileys',
@@ -37,7 +37,7 @@
       'legal-heading': 'Legal Information',
       'privacy': 'Privacy Policy',
       'legal-notice': 'Legal Notice',
-      'terms': 'Terms &amp; Conditions',
+      'terms': 'Terms & Conditions',
       'copyright': '\u00a9 2026 Copy My Emoji',
       '404-title': 'Page Not Found',
       '404-message': 'The page you are looking for does not exist.',
