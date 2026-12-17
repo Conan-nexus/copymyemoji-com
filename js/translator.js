@@ -64,7 +64,19 @@
       'kb-objects': 'Objects',
       'kb-symbols': 'Symbols',
       'kb-flags': 'Flags',
-      'ad': 'Advertisement'
+      'ad': 'Advertisement',
+      'blog-heading': 'Emoji Blog',
+      'blog-subtitle': 'Guides, tips, and resources to help you master emojis on every device.',
+      'article-en-guide-title': 'How to Copy and Paste Emojis \u2014 Complete Guide',
+      'article-en-guide-excerpt': 'Learn how to copy and paste emojis on any device \u2014 Windows, Mac, iPhone, Android, and more. Discover native emoji pickers, keyboard shortcuts, and pro tips for social media.',
+      'article-en-meanings-title': 'Emoji Meanings \u2014 Complete List of Emoji Meanings and Symbols',
+      'article-en-meanings-excerpt': 'Discover what each emoji really means with our complete emoji dictionary. From smileys and hearts to animals and symbols, learn the true meaning behind 50+ popular emojis.',
+      'article-fr-guide-title': 'Comment Copier et Coller des Emojis \u2014 Guide Complet',
+      'article-fr-guide-excerpt': 'Apprenez \u00e0 copier et coller des emojis sur tous vos appareils. Guide complet pour Windows, Mac, iPhone, Android et outils en ligne.',
+      'article-fr-meanings-title': 'Signification des Emojis \u2014 Liste Compl\u00e8te des Significations',
+      'article-fr-meanings-excerpt': 'D\u00e9couvrez ce que chaque emoji signifie vraiment. Des smileys aux c\u0153urs en passant par les animaux et les symboles, apprenez la signification de 50+ emojis populaires.',
+      'read-more-en': 'Read More \u2192',
+      'read-more-fr': 'Lire la suite \u2192'
     },
     fr: {
       'site-title': 'Emoji Copier-Coller \u2014 Copiez et Collez 3\u202f700+ Emojis Gratuitement | Copy My Emoji',
@@ -124,7 +136,19 @@
       'kb-objects': 'Objets',
       'kb-symbols': 'Symboles',
       'kb-flags': 'Drapeaux',
-      'ad': 'Publicit\u00e9'
+      'ad': 'Publicit\u00e9',
+      'blog-heading': 'Blog Emoji',
+      'blog-subtitle': 'Guides, astuces et ressources pour ma\u00eetriser les emojis sur tous vos appareils.',
+      'article-en-guide-title': 'How to Copy and Paste Emojis \u2014 Complete Guide',
+      'article-en-guide-excerpt': 'Learn how to copy and paste emojis on any device \u2014 Windows, Mac, iPhone, Android, and more.',
+      'article-en-meanings-title': 'Emoji Meanings \u2014 Complete List of Emoji Meanings and Symbols',
+      'article-en-meanings-excerpt': 'Discover what each emoji really means with our complete emoji dictionary.',
+      'article-fr-guide-title': 'Comment Copier et Coller des Emojis \u2014 Guide Complet',
+      'article-fr-guide-excerpt': 'Apprenez \u00e0 copier et coller des emojis sur tous vos appareils. Guide complet pour Windows, Mac, iPhone, Android et outils en ligne.',
+      'article-fr-meanings-title': 'Signification des Emojis \u2014 Liste Compl\u00e8te des Significations',
+      'article-fr-meanings-excerpt': 'D\u00e9couvrez ce que chaque emoji signifie vraiment. Des smileys aux c\u0153urs en passant par les animaux et les symboles, apprenez la signification de 50+ emojis populaires.',
+      'read-more-en': 'Read More \u2192',
+      'read-more-fr': 'Lire la suite \u2192'
     }
   };
 
