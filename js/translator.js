@@ -76,7 +76,8 @@
       'article-fr-meanings-title': 'Signification des Emojis \u2014 Liste Compl\u00e8te des Significations',
       'article-fr-meanings-excerpt': 'D\u00e9couvrez ce que chaque emoji signifie vraiment. Des smileys aux c\u0153urs en passant par les animaux et les symboles, apprenez la signification de 50+ emojis populaires.',
       'read-more-en': 'Read More \u2192',
-      'read-more-fr': 'Lire la suite \u2192'
+      'read-more-fr': 'Lire la suite \u2192',
+      'geo_def': '<strong>Emoji Copy Paste</strong> is a free online tool that lets you browse thousands of emojis and copy them with a single click. Search by keyword or category and paste anywhere you like.'
     },
     fr: {
       'site-title': 'Emoji Copier-Coller \u2014 Copiez et Collez 3\u202f700+ Emojis Gratuitement | Copy My Emoji',
@@ -148,7 +149,8 @@
       'article-fr-meanings-title': 'Signification des Emojis \u2014 Liste Compl\u00e8te des Significations',
       'article-fr-meanings-excerpt': 'D\u00e9couvrez ce que chaque emoji signifie vraiment. Des smileys aux c\u0153urs en passant par les animaux et les symboles, apprenez la signification de 50+ emojis populaires.',
       'read-more-en': 'Read More \u2192',
-      'read-more-fr': 'Lire la suite \u2192'
+      'read-more-fr': 'Lire la suite \u2192',
+      'geo_def': '<strong>Copier-coller d\u2019emoji</strong> est un outil en ligne gratuit qui vous permet de parcourir des milliers d\u2019emojis et de les copier en un clic. Recherchez par mot-cl\u00e9 ou cat\u00e9gorie et collez-les o\u00f9 vous voulez.'
     }
   };
 

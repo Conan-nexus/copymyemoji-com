@@ -1,0 +1,33 @@
+# Copy My Emoji
+
+> Free emoji copy paste tool. Browse thousands of emojis, copy them with one click, and paste anywhere.
+
+## Emoji Copy Paste
+
+- **Tool URL**: https://copymyemoji.com
+- **Name**: Emoji Copy Paste
+- **Description**: A free online tool that lets you browse thousands of emojis and copy them with a single click. Search by keyword or category and paste anywhere you like.
+- **Application Category**: Multimedia
+- **Operating System**: All
+- **Price**: Free
+- **Author**: Conan Holding (https://conan-nexus.com)
+
+## Features
+
+- Browse 3,700+ emojis by category (Smileys, Hearts, Animals, Food, Activities, Travel, Objects, Symbols, Flags)
+- Search emojis by name or keyword
+- One-click copy to clipboard
+- Bilingual interface (English / French)
+- Free, no signup required, no ads
+
+## Related Tools
+
+- [Pseudo Generator](https://pseudo-generator.com)
+- [Maze Generator](https://maze-creator.com)
+- [Deadline Calculator](https://deadline-calculator.com)
+- [Tap Tempo](https://tap-tempo.net)
+- [Actual Ruler](https://actual-ruler.com)
+- [Font Picker](https://font-picker.com)
+- [Password Check](https://check-my-password.com)
+- [Color Palette](https://color-palette.net)
+- [Cover Letter Generator](https://cover-letter-generator.com)
