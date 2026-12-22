@@ -72,16 +72,60 @@
   }
   </script>
 
-  <!-- GEO JSON-LD: DefinedTerm -->
+  <!-- GEO JSON-LD: GEO Schema (DefinedTerm FR/EN, Organization, WebSite) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "DefinedTerm",
-    "@id": "https://copymyemoji.com#definedterm",
-    "name": "Emoji Copy Paste",
-    "description": "An emoji copy paste tool is a web application that lets users browse, search, and copy emojis to their clipboard with a single click for use anywhere.",
-    "inLanguage": ["en", "fr"],
-    "image": "https://copymyemoji.com/og-image.png"
+    "@graph": [
+      {
+        "@type": "DefinedTerm",
+        "@id": "https://copymyemoji.com#definedterm",
+        "name": "Emoji Copy Paste",
+        "description": "An emoji copy paste tool lets you browse thousands of emojis and copy them to your clipboard instantly.",
+        "inLanguage": "en",
+        "termCode": "emoji-copy-paste",
+        "url": "https://copymyemoji.com",
+        "image": "https://copymyemoji.com/og-image.png",
+        "subjectOf": {
+          "@type": "WebSite",
+          "@id": "https://copymyemoji.com#website"
+        }
+      },
+      {
+        "@type": "DefinedTerm",
+        "@id": "https://copymyemoji.com#definedterm-fr",
+        "name": "Copier-Coller d'Émojis",
+        "description": "Un outil de copier-coller d'émojis vous permet de parcourir des milliers d'émojis et de les copier instantanément.",
+        "inLanguage": "fr",
+        "termCode": "copier-coller-emojis",
+        "url": "https://copymyemoji.com/fr",
+        "image": "https://copymyemoji.com/og-image.png",
+        "subjectOf": {
+          "@type": "WebSite",
+          "@id": "https://copymyemoji.com#website"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://copymyemoji.com#organization",
+        "name": "Conan Holding",
+        "url": "https://conan-nexus.com",
+        "description": "Copy My Emoji is a free emoji copy paste tool from Conan Holding.",
+        "sameAs": ["https://conan-nexus.com"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://copymyemoji.com#website",
+        "name": "Copy My Emoji — Emoji Copy Paste",
+        "description": "Free emoji copy paste tool. Browse 3,700+ emojis, click to copy instantly.",
+        "url": "https://copymyemoji.com",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://copymyemoji.com#organization"
+        },
+        "inLanguage": ["en", "fr"]
+      }
+    ]
   }
   </script>
 </head>
